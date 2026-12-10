@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Amajing Cantik — Percantik Foto Otomatis</title>
+<meta name="description" content="Percantik wajah di foto secara otomatis: kulit halus, cerah, bibir merona, mata berbinar. Diproses di HP/laptopmu, foto tidak diunggah.">
+<meta name="theme-color" content="#be185d">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="brand/ikon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="brand/ikon.svg" alt="" width="32" height="32"><div><b>Amajing Cantik</b><small>Percantik foto otomatis</small></div></div>
+  <div class="top-actions">
+    <button id="btnNew" class="ghost" hidden>🖼️ Foto lain</button>
+  </div>
+</header>
+
+<main>
+  <section id="empty" class="empty">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept="image/*" hidden>
+      <div class="drop-ico">✨</div>
+      <div class="drop-t">Pilih atau seret foto ke sini</div>
+      <div class="drop-s">Wajah langsung dipercantik otomatis. Foto diproses di perangkatmu, tidak diunggah ke mana pun.</div>
+      <span class="btn">Pilih Foto</span>
+    </label>
+    <label class="btn ghost cam"><input type="file" id="cam" accept="image/*" capture="user" hidden>📷 Ambil dari kamera</label>
+  </section>
+
+  <section id="work" class="work" hidden>
+    <div class="stage-wrap">
+      <div class="stage" id="stage">
+        <canvas id="cvOut"></canvas>
+        <canvas id="cvOrig" class="orig"></canvas>
+        <div class="split" id="split"><span>◀ ▶</span></div>
+        <div class="faces" id="faces"></div>
+        <div class="busy" id="busy"><div class="spin"></div><span id="busyTxt">Memproses…</span></div>
+      </div>
+      <div class="stage-bar">
+        <span class="tag">Sebelum</span>
+        <input type="range" id="splitRange" min="0" max="100" value="50" aria-label="Geser bandingkan sebelum/sesudah">
+        <span class="tag">Sesudah</span>
+      </div>
+      <p class="hint" id="faceHint"></p>
+    </div>
+
+    <aside class="panel">
+      <div class="presets" id="presets">
+        <button data-p="off">Asli</button>
+        <button data-p="natural">Natural</button>
+        <button data-p="sedang" class="on">Cantik</button>
+        <button data-p="glam">Glam</button>
+      </div>
+
+      <div class="sliders" id="sliders"></div>
+
+      <div class="row-lips">
+        <span>Warna bibir</span>
+        <div class="swatches" id="swatches"></div>
+      </div>
+
+      <div class="actions">
+        <button id="btnSave" class="btn">⬇️ Simpan Foto</button>
+        <button id="btnShare" class="btn ghost" hidden>📤 Bagikan</button>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer class="foot">
+  Dibuat oleh<img class="logo-inline" src="brand/logo-kecil.svg" alt="Amajing Labs">
+  <span class="dot">·</span>
+  <a href="https://forms.gle/fZAtNMCwKqhQhgpKA" target="_blank" rel="noopener">💬 Kirim masukan</a>
+  <span class="dot">·</span>
+  <a href="https://saweria.co/amajinglabs" target="_blank" rel="noopener">☕ Traktir kopi</a>
+  <span class="dot" data-inst hidden>·</span>
+  <a href="#" id="installLink" data-inst hidden>⬇️ Instal</a>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

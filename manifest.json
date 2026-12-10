@@ -1,0 +1,16 @@
+{
+  "id": "./?app=amajing-cantik",
+  "name": "Amajing Cantik",
+  "short_name": "Cantik",
+  "description": "Percantik wajah di foto otomatis: kulit halus, cerah, bibir merona, mata berbinar. Diproses di perangkat. Dari Amajing Labs.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf6f8",
+  "theme_color": "#be185d",
+  "categories": ["photo", "lifestyle"],
+  "icons": [
+    { "src": "./brand/ikon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
